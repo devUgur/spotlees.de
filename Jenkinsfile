@@ -33,7 +33,7 @@ pipeline {
                     // Verzeichnis leeren
                     sh "rm -rf ${targetDir}/*"
                     // Dateien kopieren
-                    sh "cp -r frontend/dist/* ${targetDir}"
+                    sh "cp -r frontend/.output/* ${targetDir}"
                 }
             }
         }
