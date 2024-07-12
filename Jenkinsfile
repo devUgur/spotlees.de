@@ -1,5 +1,9 @@
 pipeline {
     agent any
+    options {
+        // Increases the timeout for the wrapper script
+        timeout(time: 60, unit: 'MINUTES')
+    }
     stages {
         stage('Install Frontend') {
             steps {
@@ -14,7 +18,10 @@ pipeline {
         stage('Build Frontend') {
             steps {
                 dir('frontend') {
-                    sh 'npm run generate'
+                    withEnv(['NODE_OPTIONS=--max_old_space_size=2048']) {
+                        sh 'npm run generate'
+                    }
+                    
                 }
             }
         }
