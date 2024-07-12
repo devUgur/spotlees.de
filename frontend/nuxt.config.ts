@@ -30,4 +30,8 @@ export default defineNuxtConfig({
       autoprefixer: {},
     },
   },
+  ssr: false,
+  nitro: {
+    preset: 'node-server'
+  }
 });
