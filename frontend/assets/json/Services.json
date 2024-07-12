@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Unterhaltsreinigung",
+    "descr": "Unsere professionelle Unterhaltsreinigung sorgt dafür, dass Ihre Räumlichkeiten stets in bestem Zustand sind. Wir bieten regelmäßige Reinigungsdienste, die individuell auf Ihre Bedürfnisse abgestimmt sind, um Sauberkeit und Hygiene zu gewährleisten. Vertrauen Sie auf unsere erfahrenen Reinigungskräfte und unser Engagement für höchste Qualität!",
+    "to": "/leistung/unterhaltsreinigung",
+    "img": "/webp/home01.webp"
+  },
+  {
+    "name": "Büro- und Gebäudereinigung",
+    "descr": "Unsere Büro- und Gebäudereinigung sorgt für eine saubere und angenehme Arbeitsumgebung. Wir reinigen gründlich und effizient alle Bereiche, von Büros über Konferenzräume bis hin zu Gemeinschaftsflächen. Mit unseren maßgeschneiderten Reinigungsplänen stellen wir sicher, dass Ihre Gebäude immer repräsentativ und gepflegt sind.",
+    "to": "/leistung/buero-und-gebaeudereinigung",
+    "img": "/webp/about01.webp"
+  },
+  {
+    "name": "Desinfektionsreinigung",
+    "descr": "Mit unserer Desinfektionsreinigung stellen wir sicher, dass Ihre Räume hygienisch rein und frei von Krankheitserregern sind. Unsere Experten verwenden modernste Desinfektionstechniken und -mittel, um höchste Hygienestandards zu gewährleisten. Schützen Sie Ihre Gesundheit und die Ihrer Mitarbeiter mit unseren zuverlässigen Desinfektionsdiensten.",
+    "to": "/leistung/desinfektionsreinigung",
+    "img": "/webp/about02.webp"
+  },
+  {
+    "name": "Glas- und Fensterreinigung",
+    "descr": "Unsere Glas- und Fensterreinigung sorgt für streifenfreie Sauberkeit und glasklare Aussichten. Wir reinigen gründlich und schonend alle Arten von Fenstern und Glasflächen, egal ob im Büro, im Gewerbe oder in Privathaushalten. Verlassen Sie sich auf unseren professionellen Service für strahlend saubere Fenster.",
+    "to": "/leistung/glas-und-fensterreinigung",
+    "img": "/home/intro01.webp"
+  },
+  {
+    "name": "Baureinigung",
+    "descr": "Nach Abschluss von Bau- oder Renovierungsarbeiten sorgt unsere Bauendreinigung dafür, dass Ihre Immobilie bezugsfertig ist. Wir entfernen gründlich alle Baureste, Staub und Schmutz, sodass Ihre Räume in perfektem Zustand erstrahlen. Unsere Experten garantieren eine gründliche und effiziente Reinigung nach jedem Bauprojekt.",
+    "to": "/leistung/bauendreinigung",
+    "img": "/home/intro02.webp"
+  },
+  {
+    "name": "Pflaster- und Natursteinreinigung",
+    "descr": "Unsere Pflaster- und Natursteinreinigung bringt Ihre Außenflächen wieder zum Strahlen. Wir verwenden spezielle Techniken und Reinigungsmittel, um hartnäckige Verschmutzungen, Moos und Algen zu entfernen, ohne die Oberflächen zu beschädigen. Verleihen Sie Ihren Wegen und Terrassen ein gepflegtes Aussehen mit unserem Fachservice.",
+    "to": "/leistung/pflaster-und-natursteinreinigung",
+    "img": "/home/intro03.webp"
+  },
+  {
+    "name": "Graffitireinigung",
+    "descr": "Unsere Graffitireinigung entfernt unerwünschte Graffitis schnell und effektiv. Wir setzen umweltfreundliche und schonende Methoden ein, um Ihre Fassaden und Oberflächen wieder in ihren ursprünglichen Zustand zu versetzen. Vertrauen Sie auf unseren erfahrenen Service, um Ihr Eigentum sauber und ansprechend zu halten.",
+    "to": "/leistung/graffitireinigung",
+    "img": "/home/intro04.webp"
+  },
+  {
+    "name": "Hausmeister- und Winterdienstservice",
+    "descr": "Unser Hausmeister- und Winterdienstservice bietet Ihnen umfassende Betreuung rund um Ihre Immobilie. Von kleinen Reparaturen und Wartungsarbeiten bis hin zu Schneeräumung und Eisbeseitigung – wir sorgen dafür, dass Ihr Gebäude und Grundstück stets gepflegt und sicher sind. Verlassen Sie sich auf unseren zuverlässigen Service für alle Jahreszeiten.",
+    "to": "/leistung/hausmeister-und-winterdienstservice",
+    "img": "/home/home01.webp"
+  }
+]
