@@ -51,7 +51,7 @@ app.use("/contact", contactRoutes);
     await mongoose.connect();
 
     httpServer.listen(PORT, () => {
-      console.log(`Server is listening on port ${PORT}`);
+      console.log(`Server is listening on port ${PORT} ...`);
     });
   } catch (e) {
     console.log("error: ", e);

@@ -132,7 +132,6 @@ img {
   width: 100%;
   object-fit: cover;
   -webkit-filter: grayscale(100%);
-
   transition: opacity 1s;
 }
 
