@@ -14,23 +14,15 @@
       class="h-full w-full"
     />
     <div id="slide-image">
-      <NuxtImg
+      <div
         v-for="(slide, index) in slides"
-        :src="slide.image"
-        class="image blur-sm opacity-0"
+        class="image opacity-0"
+        :style="{ backgroundImage: `url(${slide.image})` }"
         :class="{
           active: index === slideIndex,
           'blur-none': index === slideIndex,
         }"
-        :placeholder="
-          img(`${slide.image}`, {
-            h: 10,
-            f: 'webp',
-            blur: 10,
-            q: 50,
-          })
-        "
-      ></NuxtImg>
+      ></div>
     </div>
     <CircleChevronRight
       :size="44"
@@ -43,14 +35,13 @@
 </template>
 
 <script setup lang="ts">
+import { ref, computed, onMounted, onUnmounted } from 'vue';
 import { CircleChevronRight, CircleChevronLeft } from "lucide-vue-next";
 
 import HomeIntro01 from "../home/intro/HomeIntro01.vue";
 import HomeIntro02 from "../home/intro/HomeIntro02.vue";
 import HomeIntro03 from "../home/intro/HomeIntro03.vue";
 import HomeIntro04 from "../home/intro/HomeIntro04.vue";
-
-const img = useImage();
 
 const slides = [
   { title: "", image: "/home/intro01.webp", component: HomeIntro01 },
@@ -61,11 +52,6 @@ const slides = [
 
 const slideIndex = ref(0);
 let intervalId: number | undefined = undefined;
-
-// Computed property for current slide component
-const currentSlide = computed(() => {
-  return slides[slideIndex.value];
-});
 
 // Computed property for current slide component
 const currentSlideComponent = computed(() => {
@@ -126,16 +112,17 @@ onUnmounted(() => {
   width: 100%;
 }
 
-img {
+.image {
   position: absolute;
   height: 100%;
   width: 100%;
-  object-fit: cover;
-  -webkit-filter: grayscale(100%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
   transition: opacity 1s;
 }
 
-img.active {
+.image.active {
   opacity: 1;
   animation: zoom 10s linear infinite;
 }

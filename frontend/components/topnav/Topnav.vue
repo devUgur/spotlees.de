@@ -26,11 +26,11 @@ const dropdownIsOpen = computed(() => {
       :class="{ 'shadow-md': !dropdownIsOpen }"
     >
       <div>
-        <NuxtImg
+        <div
+          id="topnav-logo"
           @click="$router.push('/')"
-          class="h-20 cursor-pointer"
-          src="/logo.webp"
-        ></NuxtImg>
+          class="h-20 w-[160px] cursor-pointer"
+        ></div>
       </div>
       <TopnavContent></TopnavContent>
       <div class="flex place-items-center">
@@ -61,4 +61,11 @@ const dropdownIsOpen = computed(() => {
   </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+#topnav-logo{
+  background-image: url("https://api.spotlees.de/logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+</style>

@@ -1,6 +1,7 @@
 pipeline {
     agent any
     stages {
+        /*
         stage('Install Frontend') {
             steps {
                 script {
@@ -18,13 +19,6 @@ pipeline {
                 }
             }
         }
-        /*stage('Test Frontend') {
-            steps {
-                dir('frontend') {
-                    sh 'npm run test'
-                }
-            }
-        }*/
         stage('Deploy Frontend') {
             steps {
                 script {
@@ -37,7 +31,7 @@ pipeline {
                 }
             }
         }
-
+        */
         stage('Install Backend') {
             steps {
                 script {
