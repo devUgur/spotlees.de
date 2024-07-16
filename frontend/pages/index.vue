@@ -16,7 +16,7 @@ useHead({
     },
     {
       name: "og:title",
-      content: "https://api.spotlees.de/logo.png",
+      content: "https://api.spotlees.de",
     },
     {
       name: "twitter:card",

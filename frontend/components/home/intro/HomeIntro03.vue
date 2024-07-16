@@ -28,14 +28,16 @@ onBeforeUnmount(() => {
         @mouseover="isHovered = true"
         @mouseleave="isHovered = false"
       >
-        <div class="text-2xl lg:text-4xl font-bold">Wer wir sind</div>
-        <div class="lg:text-xl">
+        <div class="text-2xl lg:text-4xl font-bold" v-motion-pop-visible :duration="500">Wer wir sind</div>
+        <div class="lg:text-xl" v-motion-fade-visible :delay="300" :duration="500" :leave="{opacity: 0}">
           Lernen Sie unser zielorientiertes und wachsendes Unternehmen kennen.
         </div>
         <button
           class="border duration-700 mt-10 rounded-xl mx-auto flex gap-1 place-items-center p-2 bg-opacity-70"
           :class="{ 'bg-[#3d3d3d]': isHovered }"
           @click="$router.push('/ueber-uns')"
+          v-motion-pop-visible :delay="300" :duration="400"
+
         >
           Mehr erfahren
           <ChevronRight class="text-white size-5"></ChevronRight>

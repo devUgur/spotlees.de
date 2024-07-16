@@ -11,6 +11,10 @@
             v-if="selectedDropdown"
             class="absolute w-[calc(100%-80px)] h-[calc(100%-80px)] m-[40px] rounded-2xl overflow-hidden"
           >
+            <div id="dropdown-image" class="h-full w-full" :style="{ backgroundImage: `url(${selectedDropdown.img})` }">
+
+            </div>
+            <!--
             <NuxtImg
               loading="lazy"
               class="w-full h-fit"
@@ -26,6 +30,7 @@
                 })
               "
             ></NuxtImg>
+            -->
           </div>
         </transition>
         <div class="h-full flex place-items-center justify-end">
@@ -109,9 +114,14 @@ const handleHover = function (element: any) {
 </script>
 
 <style scoped>
+#dropdown-image{
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
 .fade-enter-active,
 .fade-leave-active {
-  transition: opacity 0.1s;
+  transition: opacity 1s;
 }
 
 .fade-enter-from,

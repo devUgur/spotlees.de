@@ -24,7 +24,7 @@
         <div class="descr">
           <div class="text" ref="descrText">{{ currentService.descr }}</div>
         </div>
-        <NuxtImg id="slug-image" ref="image" :src="'/webp/home01.webp'" />
+        <div id="slug-image" ref="image" :style="{backgroundImage: 'url('+currentService.img+')'}"></div>
       </div>
       <div class="grid justify-center gap-4 text-center lg:hidden">
         <div class="flex place-items-center justify-center">
@@ -184,11 +184,13 @@ button:hover {
 .descr button {
   margin-top: 15px;
 }
-img {
+
+#slug-image{
   flex: 1 0 300px;
   height: 400px;
   width: 100%;
-  background-position: center center;
+  background-repeat: no-repeat;
+  background-position: center;
   background-size: cover;
 }
 </style>

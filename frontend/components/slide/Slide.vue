@@ -6,6 +6,10 @@
       :style="{ color: 'var(--secondary-color)' }"
       class="slide-button left"
       @click="prevSlide"
+      v-motion
+      :initial="{ opacity: 0, x: -100 }"
+      :enter="{ opacity: 1, x: 0, scale: 1 }"
+
     />
     <component
       id="slide-content"
@@ -30,7 +34,14 @@
       :style="{ color: 'var(--secondary-color)' }"
       class="slide-button right"
       @click="nextSlide"
+      v-motion
+      :initial="{ opacity: 0, x: 100 }"
+      :enter="{ opacity: 1, x: 0, scale: 1 }"
     />
+
+    <div id="slide-pagination">
+      <div class="pagination border" :class="{'border-4': index === slideIndex}" v-for="(slide, index) in slides" @click="setSlide(index)"></div>
+    </div>
   </div>
 </template>
 
@@ -74,6 +85,11 @@ const nextSlide = () => {
 
 const prevSlide = () => {
   slideIndex.value = (slideIndex.value - 1 + slides.length) % slides.length;
+  initInterval();
+};
+
+const setSlide = (index: number) => {
+  slideIndex.value = index
   initInterval();
 };
 
@@ -141,6 +157,27 @@ onUnmounted(() => {
 
 .slide-button.right {
   right: 0;
+}
+
+#slide-pagination{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  position: absolute;
+  bottom: 30px;
+  z-index: 5;
+  margin-right: 50%;
+  margin-left: calc(50% - 60px);
+  max-width: 120px;
+  width: 100%;
+} 
+
+.pagination {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer; 
+  transition: border 400ms ease-in;
 }
 
 @keyframes zoom {

@@ -34,7 +34,7 @@ const dropdownIsOpen = computed(() => {
       </div>
       <TopnavContent></TopnavContent>
       <div class="flex place-items-center">
-        <WhatsappLink /> <TopnavMenuButton></TopnavMenuButton>
+        <WhatsappLink class="hidden lg:flex" /> <TopnavMenuButton></TopnavMenuButton>
       </div>
     </div>
     <div id="topnav-dropdown" class="h-full max-h-[60vh]">

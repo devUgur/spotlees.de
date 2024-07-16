@@ -12,6 +12,7 @@ useSeoMeta({
 </script>
 
 <template>
+  
   <div>
     <NuxtRouteAnnouncer />
     <Topnav></Topnav>

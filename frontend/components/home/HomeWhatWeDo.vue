@@ -6,7 +6,7 @@ import { ChevronRight } from "lucide-vue-next";
     id="home-what-we-do-component"
     class="min-h-screen grid gap-16 p-12 py-24 place-items-center place-content-center"
   >
-    <div class="text-center text-3xl lg:text-4xl">WAS WIR MACHEN ?</div>
+    <div class="text-center text-3xl lg:text-4xl" v-motion-pop-visible :duration="500">WAS WIR MACHEN ?</div>
     <div class="container mx-auto flex justify-center flex-wrap gap-10">
       <div class="card">
         <div class="icon">

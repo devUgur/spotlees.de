@@ -14,9 +14,11 @@ import { ChevronRight } from "lucide-vue-next";
         <div id="about-us-img" class="h-[400px] rounded-xl"></div>
       </div>
       <div
-        class="grid gap-4 w-full h-full right place-items-center lg:place-items-start"
+        class="overflow-hidden grid gap-4 w-full h-full right place-items-center lg:place-items-start"
       >
-        <div class="text-3xl lg:text-4xl uppercase">Über Uns</div>
+        <div class="text-3xl lg:text-4xl uppercase" v-motion-slide-visible-left :duration="500">
+          <span>Über Uns</span>
+        </div>
         <div class="text-center lg:text-left">
           Spotlees Facility Management ist ein aufstrebendes Unternehmen für
           Gebäudemanagement und Reinigungsdienste mit Sitz in Dortmund, das sich

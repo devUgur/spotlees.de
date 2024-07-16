@@ -8,14 +8,14 @@ import Info from "@/assets/json/Info.json";
     class="bg-[#3d3d3d] text-white p-12 grid place-items-center gap-8"
   >
     <div id="footer-top" class="flex flex-wrap gap-4 justify-center">
-      <div class="content">
+      <NuxtLink to="/#__nuxt" class="content">
         <img class="h-24 rounded-xl" src="@/assets/webp/logo.webp" />
-      </div>
-      <div class="content text-center">
+      </NuxtLink>
+      <a class="content text-center hover:underline hover:cursor-pointer" target="_blank" href="https://g.co/kgs/2jz7V3n">
         <p>Spotlees Facility Management</p>
         <p>Am Rabensmorgen 76</p>
         <p>44141 Dortmund</p>
-      </div>
+      </a>
       <div class="content text-center">
         <div class="flex gap-2 place-items-center">
           <Phone :size="18" strokeWidth="{1}"></Phone>

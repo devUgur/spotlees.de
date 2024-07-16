@@ -28,10 +28,10 @@ onBeforeUnmount(() => {
         @mouseover="isHovered = true"
         @mouseleave="isHovered = false"
       >
-        <div class="text-2xl lg:text-4xl font-bold">
+        <div class="text-2xl lg:text-4xl font-bold" v-motion-pop-visible :duration="500">
           Ganz einfach & schnell verbinden
         </div>
-        <div class="lg:text-xl">
+        <div class="lg:text-xl" v-motion-fade-visible :delay="400" :duration="500">
           Treten Sie mit uns in Kontakt und erfahren Sie mehr über unsere
           Dienstleistungen.
         </div>
@@ -39,6 +39,7 @@ onBeforeUnmount(() => {
           class="border duration-700 mt-10 rounded-xl mx-auto flex gap-1 place-items-center p-2 bg-opacity-70"
           :class="{ 'bg-[#3d3d3d]': isHovered }"
           @click="$router.push('/kontakt')"
+          v-motion-pop-visible :delay="300" :duration="400"
         >
           Mehr erfahren
           <ChevronRight class="text-white size-5"></ChevronRight>

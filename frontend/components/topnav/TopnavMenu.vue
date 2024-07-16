@@ -2,6 +2,7 @@
 import { computed } from "vue";
 import { useTopnavStore } from "@/store/topnav";
 import { RouterLink } from "vue-router";
+import Info from "@/assets/json/Info.json";
 
 const links = computed(() => {
   return useTopnavStore().getLinks;
@@ -43,21 +44,19 @@ const menuIsOpen = computed(() => {
         >
           oder
         </p>
-        <button
-          class="h-14 relative flex bg-opacity-50 duration-[2s]"
-          :class="{ 'bg-white': menuIsOpen }"
-        >
-          <div id="whatsapp" class="">
-            <a
-              target="_blank"
-              class="absolute w-full h-full flex gap-2 justify-center place-items-center text-nowrap hover:underline hover:cursor-pointer"
-              href="https://api.whatsapp.com/send?phone=491602116161"
-            >
-              <span>+49 (0) 1602116161</span>
-              <img class="h-8" src="@/assets/svg/whatsapp.svg"
-            /></a>
-          </div>
-        </button>
+        <div class="relative h-14 bg-white bg-opacity-50">
+          <a
+            target="_blank"
+            class="absolute w-full h-full flex place-items-center justify-center gap-2 "
+            :href="
+              'https://api.whatsapp.com/send?phone=' +
+              Info.phone.split('+').join('')
+            "
+            >{{ Info.phone }}
+            <img class="h-8" src="@/assets/svg/whatsapp.svg" />
+          </a
+          >
+        </div>
       </div>
     </div>
   </div>

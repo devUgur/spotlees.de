@@ -28,8 +28,8 @@ onBeforeUnmount(() => {
         @mouseover="isHovered = true"
         @mouseleave="isHovered = false"
       >
-        <div class="title text-3xl lg:text-4xl font-bold">Was wir bieten</div>
-        <div class="lg:text-xl">
+        <div class="title text-3xl lg:text-4xl font-bold" v-motion-pop-visible :duration="500">Was wir bieten</div>
+        <div class="lg:text-xl" v-motion-fade-visible :delay="300" :duration="500" :leave="{opacity: 0}">
           Unsere Dienstleistungen garantieren saubere und gepflegte
           Räumlichkeiten. Überzeugen Sie sich von unserer Qualität und unserem
           Engagement.
@@ -38,6 +38,8 @@ onBeforeUnmount(() => {
           class="border duration-700 rounded-xl mt-10 mx-auto flex gap-1 place-items-center p-2 bg-opacity-70"
           :class="{ 'bg-[#3d3d3d]': isHovered }"
           @click="$router.push('/leistungen')"
+          v-motion-pop-visible :delay="300" :duration="400"
+
         >
           Mehr erfahren
           <ChevronRight class="text-white size-5"></ChevronRight>
