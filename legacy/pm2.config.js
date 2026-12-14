@@ -11,7 +11,7 @@ module.exports = {
         NODE_ENV: "production",
         MONGO_URI: "mongodb://localhost:27017/spotlees",
         MAIL_ADRESS: "info@spotlees.de",
-        MAIL_PASSWORD: "Spotlees2024.",
+        MAIL_PASSWORD: "" // entfernt; früher im Klartext, das Passwort ist zu ändern
       },
     },
   ],
