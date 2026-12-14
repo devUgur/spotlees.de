@@ -1,0 +1,13 @@
+{
+  // The demo as static assets on Cloudflare Workers. `pnpm build` writes ./out.
+  //   branch dev  -> spotlees-demo-dev on workers.dev (env "dev"), previews per pull request
+  //   branch main -> spotlees-demo on workers.dev
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "spotlees-demo",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./out", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" },
+  "workers_dev": true,
+  "env": {
+    "dev": { "name": "spotlees-demo-dev", "workers_dev": true, "preview_urls": true }
+  }
+}

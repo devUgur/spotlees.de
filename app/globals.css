@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Concept: cleanliness shows as order and white space, not as gloss.
+ * - brand (petrol): calm and reliable, the colour of water and glass; replaces the grey look of the 2024 site.
+ * - action (lemon): the one colour for the main action, fresh and clearly not decoration.
+ * - ink / mist: a cool neutral scale; body text on paper has a contrast above 10:1, muted text above 5:1.
+ */
+@theme {
+  --color-paper: #ffffff;
+  --color-mist: #f2f7f7;
+  --color-line: #d5e3e4;
+  --color-ink: #0e2a2d;
+  --color-muted: #47646a;
+  --color-brand: #0d5c63;
+  --color-brand-deep: #083f45;
+  --color-brand-soft: #dceef0;
+  --color-action: #ffd45c;
+  --color-action-deep: #f2bf2e;
+
+  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1.25rem;
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/*
+ * Motion. One reveal for the whole site (src/components/Reveal.tsx sets data-shown once), only transform and
+ * opacity, and one "wipe" in the hero that plays once. Reduced motion shows everything at rest.
+ */
+@layer components {
+  .reveal {
+    opacity: 0;
+    transform: translateY(1.25rem);
+    transition:
+      opacity 500ms var(--ease-out-soft),
+      transform 500ms var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal[data-shown="true"] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .wipe {
+    transform-origin: left;
+    animation: wipe 1100ms var(--ease-out-soft) 300ms both;
+  }
+  .shine {
+    animation: shine 1100ms var(--ease-out-soft) 300ms both;
+  }
+  @keyframes wipe {
+    from {
+      transform: scaleX(1);
+    }
+    to {
+      transform: scaleX(0);
+    }
+  }
+  @keyframes shine {
+    from {
+      transform: translateX(-12%);
+      opacity: 0;
+    }
+    40% {
+      opacity: 1;
+    }
+    to {
+      transform: translateX(112%);
+      opacity: 0;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .wipe {
+    animation: none;
+    transform: scaleX(0);
+  }
+  .shine {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Without JavaScript nothing stays hidden. */
+@media (scripting: none) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
