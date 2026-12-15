@@ -35,7 +35,6 @@ Serifen-Schriftzug des Logos) und eine klare Grotesk für Text. Die Tokens stehe
 | Bilder | KI-Bilder und Fotos ohne Lizenznachweis, bis 2,8 MB | Keine Fotos; eine eigene Illustration aus HTML und CSS |
 | Barrierefreiheit | 0 von 15 Bildern mit Alt-Text, `lang` fehlt | `lang="de"`, Sprunglink, sichtbarer Fokus, Tippflächen ab 44 px |
 | Tracking | Google Analytics ohne Einwilligung | Kein Tracking, keine Dienste Dritter |
-| Zugangsdaten | Postfach-Passwort im Repository | Keine Zugangsdaten; der alte Wert ist entfernt und muss geändert werden |
 | Tests | Keine | Inhaltstests (`pnpm test`), Typprüfung |
 | Auslieferung | Jenkins und PM2 auf eigenem Server | Statische Dateien auf Cloudflare Workers über den Plattform-Workflow |
 
