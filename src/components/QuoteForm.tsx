@@ -115,7 +115,7 @@ export function QuoteForm({ preselected }: { preselected?: string }) {
   );
 
   return (
-    <form noValidate onSubmit={onSubmit} className="rounded-card border border-line bg-paper p-6 sm:p-8">
+    <form method="post" noValidate onSubmit={onSubmit} className="rounded-card border border-line bg-paper p-6 sm:p-8">
       <div className="grid gap-5 sm:grid-cols-2">
         {select("service", "Leistung", services.map((service) => service.name), false, preselected)}
         {select("objectType", "Art des Objekts", objectTypes, true)}
